@@ -1,0 +1,279 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(./images/back3.png);
+    background-repeat:no-repeat ;
+    background-size:cover;
+    background-position: center;
+    
+}
+
+:root{
+    --first-color:blue;
+    --seconde-color:lightgray;
+}
+.container{
+    width: 100%;
+    height: 100%;
+    display:grid;
+    flex-direction: column;
+}
+.navbar{
+    position: sticky;
+    top: 0;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    /* padding: 15px 40px; */
+    box-shadow: 0 2px 5px rgba(0,0,0,0 1);
+    z-index: 1000;
+}
+.list{
+    width: 100%;
+    height: 4.5em;
+    gap: 2.9em;
+    display:flex; 
+    /* justify-content:center; */
+    border: 2px solid green;
+    background-color: var(--first-color);
+
+    
+}
+.logo{
+    width: 4em;
+    height: 3.3em;
+    margin-right: 10px;
+    margin-bottom: 0em;
+    margin-top: 0.3em;
+    border-radius: 0.3em;
+}
+
+.manubar{
+    display: flex;
+    gap: 1em;
+    list-style-type:none;
+    margin-top: 0.8em;
+    font-size: 1.4em;
+    
+}
+
+.manubar li a{
+    text-decoration: none;
+    padding: 0.3em;
+    border-radius: 3px;
+    color: white;
+    font-size: 0.7em;
+    transition: all 1s;
+    background: linear-gradient(blue,rgb(69, 187, 226));;
+
+}
+.manubar :hover{
+    color: rgb(12, 11, 9);
+    transform: scale(1.1);
+    
+}
+.register{
+    margin-top: 1em;
+    /* width: 3em; */
+    border: none;
+    cursor: pointer;
+    background:linear-gradient(blue,lightblue);
+    border-radius: 5px;
+    color: white;
+    padding: 0.5em 1em 0.5em 1em;
+    /* margin-right: 0; */
+   
+}
+.login{
+    margin-top: 1em;    
+    border-radius: 3px;
+    background:linear-gradient(blue,lightblue);
+    padding: 0.5em;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-right: 10em;
+}
+
+h4{
+    margin-bottom: 10px;
+}
+.hero{
+    width: 100%;
+}
+.hero img{
+    width: 15vw;
+    height: 30vh;
+    margin-right: 60em;
+    margin-top: -10em;
+    border-radius: 20em;
+}
+h1{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     margin-top: 1.5em;
+     margin-right: 1.6em;
+    /* margin-bottom: 3em;  */
+    color: white;
+}
+.hero p{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 1.3em;
+    margin-bottom: 1em;
+    text-align: center;
+    font-size: 1.5em;
+    color: white;
+}
+.hero h4{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 1.5em;
+    text-align: center;
+    font-size: 1.5em;
+    color: white;
+}
+
+.form{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+}
+
+.formarea{
+    width: 30%;
+    height: 50%;
+    border: 2px solid gray;
+    border-radius: 1em;
+    margin-top: 1em;
+    display: flex;
+    align-items: center;
+    
+}
+.card5{
+    display: flex;
+    width: 20vw;
+    height: 60vh;
+    flex-direction: column;
+    /* border: 1px solid gray; */
+    border-radius: 5px;
+    /* background-color: lightgray; */
+    align-items: center;
+    margin-top: 0.9em;
+    margin-right: 5em;
+    text-align: center;
+}
+.card5 img{
+    width: 80%;
+    margin-top: 20px;
+    margin-bottom: 1em;
+}
+.card5 h2{
+    color:white;
+}
+.card5 p{
+    color:white;
+}
+
+label{
+    color: white;
+}
+legend{
+    color: white;
+}
+.formarea h2{
+    color: white;
+    margin-right: 5em;
+}
+#name{
+    margin-right: 3.5em;
+}
+#name label{
+    margin-right: 3.2em;
+}
+
+#phone{
+    margin-right: 6.4em;
+}
+#phone label{
+    margin-right: 0.3em;
+}
+
+#address{
+    margin-right: 3.5em;
+    
+}
+#address label{
+    margin-right: 3.1em;
+}
+
+#selection{
+    margin-right: 6.4em;
+}
+#selection label{
+    margin-right: 0.3em;
+}
+
+#textarea{
+    margin-right: 6em;
+    border-radius: 1em;
+}
+
+#submit{
+    margin-right: 18em;
+    margin-bottom: 1em;
+    
+}
+#submit-click{
+    cursor: pointer;
+    padding: 2px 10px 2px 10px;
+    border-radius: 0.3em;
+}
+.success-box{
+    display: none;
+    text-align: center;
+    margin: 20px;
+    padding: 1em;
+}
+.success-box h3,p{
+    color: white;
+}
+:target{
+    display:block;
+}
+
+
+
+
+
+
+
+
+
+.footer{
+    display: flex;
+    text-align: center;
+    width: 100%;
+    height: 50%;
+    color: white;
+    background-color: var(--first-color);
+    margin-top: 1em;
+    font-size: 1.5em;
+    padding: 20px;
+    gap: 20px;
+}
+.socail-icons img{
+    width: 1.4em;
+    margin-right: 15px;
+
+}
+.footer-center{
+    text-align: center;
+    flex: 1;
+    margin-top: 2.4em;
+}
+.footer-right{
+    text-align: left;
+    
+}
