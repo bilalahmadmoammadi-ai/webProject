@@ -93,7 +93,7 @@ body{
     border-radius: 5px;
     color: white;
     padding: 0.5em 1em 0.5em 1em;
-    /* margin-right: em; */
+    margin-right: -1em;
     cursor: pointer;
     border: none;
    
@@ -106,7 +106,7 @@ body{
     color: white;
     border: none;
     cursor: pointer;
-    margin-right: 10em;
+    margin-right: 20em;
 
 }
 #container1{
@@ -121,7 +121,7 @@ body{
 .hero img{
     width: 15vw;
     height: 30vh;
-    margin-right: 61em;
+    margin-right: 68em;
     margin-top: -10em;
     border-radius: 20em;
 }
