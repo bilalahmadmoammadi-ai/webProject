@@ -292,11 +292,137 @@ legend{
     text-align: left;
     
 }
-h5{
-    /* margin-bottom: 10px; */
-}
+
+
 #features{
     text-align: right;
     margin-right: 4.3em;
     color: var(--white);
+}
+@media screen and (max-widht:1200px){
+    .formarea{
+        width: 50%;
+    }
+    .card5{
+        width: 40%;
+        margin: auto;
+    }
+    .hero img{
+        width: 20vw;
+        margin-right: 0;
+    }
+    
+}
+@media screen and (max-width:1024px){
+    .navbar{
+        flex-wrap: wrap;
+    }
+    .list{
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px;
+    }
+    .manubar{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .login{
+        margin-right: 0;
+    }
+    .hero{
+        text-align: center;
+    }
+    .hero img{
+        width: 25vw;
+        margin: 0,auto;
+        display: block;
+    }
+    .form{
+        flex-direction: column;
+        align-items: center;
+    }
+    .formarea{
+        width: 70%;
+        height: auto;
+    }
+    .card5{
+        width: 60%;
+        margin: auto;
+    }
+    .footer{
+        flex-wrap: wrap;
+        text-align: center;
+    }
+    
+}
+
+@media screen and (max-widht:768px){
+    .manubar{
+        flex-direction: column;
+    }
+    .list{
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+    }
+    .manubar{
+        flex-direction: column;
+        align-items: center;
+    }
+    .login{
+        margin-right: 0;
+    }
+    .register{
+        margin-right: 0;
+    }
+    .hero{
+        text-align: center;
+    }
+    .hero img{
+        width: 40vw;
+        margin-top: 0;
+    }
+    .form{
+        flex-direction: column;
+        align-items: center;
+    }
+    .formarea{
+        width: 85%;
+        padding: 15px;
+    }
+    .card5{
+        width: 85%;
+        margin: auto;
+    }
+    .footer{
+        flex-direction: column;
+        text-align: center;
+    }
+    
+}
+@media screen and (max-width:480px){
+    h1{
+        font-size: 1.2em;
+        text-align: center;
+    }
+    .hero p{
+        font-size: 1em;
+    }
+    .hero h4{
+        font-size: 1em;
+    }
+    .formarea{
+        width: 95%;
+        padding: 10px;
+    }
+    .formarea input,.formarea textarea{
+        font-size: 0.9em;
+    }
+    .card5{
+        width: 95%;
+    }
+    .footer{
+        font-size: 1em;
+    }
+    
 }

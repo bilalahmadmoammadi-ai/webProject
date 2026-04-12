@@ -391,7 +391,103 @@ h5{
     margin-right: 4.3em;
     color: var(--white);
 }
+@media  screen and (max-widht:1024px){
+    .manubar{
+        flex-wrap: wrap;
+        font-size: 1.1em;
+    }
+    .hero{
+        margin-right: 0;
+        width: 25vw;
+        height: 25vh;
+    }
+    #masseages{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .card{
+        width: 40%;
+        height: auto;
+    }
+    .card6,.card7,.card8,.card9,.card10,.card11{
+        width: 40%;
+        height: auto;
+        margin-right: 0;
+    }
+    .askes-answeres{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .footer{
+        flex-wrap: wrap;
+        text-align: center;
+    }
+    
+}
+@media screen and (max-widht:768px){
+    .list{
+        flex-direction: column;
+        height: auto;
+    }
+    .manubar{
+        flex-direction: column;
+        align-items: center;
+    }
+    .hero img{
+        width: 40vh;
+        height: auto;
+        margin: 0 auto;
+        display: block;
+    }
+    .card{
+        width: 80%;
+        margin: auto;
+    }
+    #masseages{
+        flex-direction: column;
+        align-items: center;
+    }
+    .card6,.card7,.card8,.card9,.card10,.card11{
+        width: 80%;
+        margin: auto;
+    }
+    .askes-answeres{
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer{
+        flex-direction: column;
+        text-align: center;
+    }
+    .login{
+        margin-right: 0;
+    }
+    .register{
+        margin-right: 0;
 
+    }
+}
 
-
+@media screen and (max-widht:480px){
+    h1{
+        font-size: 1.2em;
+        text-align: center;
+    }
+    .hero p{
+        font-size: 1em;
+    }
+    .hero h4{
+        font-size: 1em;
+    }
+    .card{
+        width: 95%;
+    }
+     .card6,.card7,.card8,.card9,.card10,.card11{
+        width: 95%;
+    }
+    .footer{
+        font-size: 1em;
+    }
+    
+}
 
